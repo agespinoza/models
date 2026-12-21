@@ -1,4 +1,4 @@
-# modelos
+# models
 
 One simple Python analysis model per day. Each model is a single self-contained script
 using only the standard library, with a different topic every day.
