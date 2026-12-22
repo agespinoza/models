@@ -13,9 +13,10 @@ problem, idea, data, method, output, takeaways and limitations.
 ## Automation
 
 The [Daily model](.github/workflows/daily-model.yml) workflow runs every day at 15:00 UTC (and on
-demand from the Actions tab). It runs [scripts/generate_model.py](scripts/generate_model.py), which
-picks a random pending topic from TOPICS.md, asks GitHub Models to write the script and its docs,
-checks that the script runs, updates TOPICS.md and commits the result. It authenticates with the
-workflow's `GITHUB_TOKEN`, so no API key is needed.
+demand from the Actions tab). It picks a random pending topic from TOPICS.md and runs Copilot CLI
+with the prompt in [.github/prompts/daily-model.md](.github/prompts/daily-model.md) to write the
+script and its docs and update TOPICS.md. The workflow then checks that the new script runs and
+commits the result. It needs a repository secret named `COPILOT_GITHUB_TOKEN`: a fine-grained
+personal access token with the "Copilot Requests" permission.
 
 See [TOPICS.md](TOPICS.md) for the full list of models done so far and the pending ideas.

@@ -7,23 +7,49 @@ on:
 
 permissions:
   contents: write
-  models: read
 
 jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
-      - name: Generate today's model
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+
+      - name: Install Copilot CLI
+        run: npm install -g @github/copilot
+
+      - name: Pick a pending topic
+        run: |
+          echo "TODAY=$(date -u +%F)" >> "$GITHUB_ENV"
+          echo "TOPIC=$(grep -E '^- [a-z0-9-]+$' TOPICS.md | sed 's/^- //' | shuf -n 1)" >> "$GITHUB_ENV"
+
+      - name: Generate the model with Copilot
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/generate_model.py
+          COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
+        run: |
+          copilot -p "TODAY=$TODAY
+          TOPIC=$TOPIC
+
+          $(cat .github/prompts/daily-model.md)" \
+            --allow-tool=write --allow-tool='shell(python3:*)' \
+            --allow-tool='shell(cat:*)' --allow-tool='shell(ls:*)' --no-ask-user
+
+      - name: Verify the result
+        run: |
+          script=$(git ls-files --others --exclude-standard models/*.py | head -n 1)
+          test -n "$script" || { echo "No new model was created"; exit 1; }
+          slug=$(basename "$script" .py)
+          test -f "docs/$slug.md" || { echo "Missing docs/$slug.md"; exit 1; }
+          grep -q "docs/$slug.md" TOPICS.md || { echo "TOPICS.md was not updated"; exit 1; }
+          python3 "$script" > /dev/null
 
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "Add daily model $(date -u +%F)"
+          git commit -m "Add daily model $TODAY: $TOPIC"
           git push
