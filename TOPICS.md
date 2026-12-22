@@ -6,8 +6,8 @@ Source of truth for which daily model was done on which day. A topic is never re
 
 | Date       | Topic               | File                                       | Summary                                              | Data      | Docs |
 |------------|---------------------|--------------------------------------------|------------------------------------------------------|-----------|------|
-| 2026-12-21 | k-nearest-neighbors | `models/2026-12-21-k-nearest-neighbors.py` | Classify fruits by majority vote of k closest points | Synthetic | [doc](docs/2026-12-21-k-nearest-neighbors.md) |
-| 2026-12-22 | ab-test             | `models/2026-12-22-ab-test.py`             | Compare conversion rates with z-test and permutation | Synthetic | [doc](docs/2026-12-22-ab-test.md) |
+| 2026-12-21 | k-nearest-neighbors | `models/2026-12-21-k-nearest-neighbors.py` | Identify penguin species by k nearest neighbors      | Palmer Penguins (vega-datasets) | [doc](docs/2026-12-21-k-nearest-neighbors.md) |
+| 2026-12-22 | ab-test             | `models/2026-12-22-ab-test.py`             | Did job training raise employment? A/B z-test | NSW job-training experiment (causaldata/Rdatasets) | [doc](docs/2026-12-22-ab-test.md) |
 
 ## Pending ideas (pick one at random each day, then move it to Done)
 
