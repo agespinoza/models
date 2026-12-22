@@ -7,6 +7,7 @@ Source of truth for which daily model was done on which day. A topic is never re
 | Date       | Topic               | File                                       | Summary                                              |
 |------------|---------------------|--------------------------------------------|------------------------------------------------------|
 | 2026-12-21 | k-nearest-neighbors | `models/2026-12-21-k-nearest-neighbors.py` | Classify fruits by majority vote of k closest points |
+| 2026-12-22 | zscore-outliers     | `models/2026-12-22-zscore-outliers.py`     | Flag response-time spikes with z-score vs modified z |
 
 ## Pending ideas (pick one at random each day, then move it to Done)
 
@@ -15,7 +16,6 @@ Source of truth for which daily model was done on which day. A topic is never re
 - moving-average
 - naive-bayes
 - logistic-regression
-- zscore-outliers
 - monte-carlo-pi
 - markov-chain
 - exponential-smoothing
