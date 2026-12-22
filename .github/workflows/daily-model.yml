@@ -2,7 +2,9 @@ name: Daily model
 
 on:
   schedule:
-    - cron: "0 15 * * *" # 07:00 PST / 08:00 PDT
+    # Two UTC slots so it is ready before 05:00 America/Denver in both MST and MDT.
+    - cron: "0 10 * * *"
+    - cron: "0 11 * * *"
   workflow_dispatch:
 
 permissions:
@@ -13,20 +15,39 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Decide whether to run
+        id: gate
+        run: |
+          today=$(TZ=America/Denver date +%F)
+          hour=$(TZ=America/Denver date +%H)
+          echo "TODAY=$today" >> "$GITHUB_ENV"
+          run=true
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            # Skip the slot that falls before 04:00 Denver, and the second slot once today's model exists.
+            if [ "$((10#$hour))" -lt 4 ] || git log --grep="^Add daily model $today" --oneline | grep -q .; then
+              run=false
+            fi
+          fi
+          echo "run=$run" >> "$GITHUB_OUTPUT"
 
       - uses: actions/setup-node@v6
+        if: steps.gate.outputs.run == 'true'
         with:
           node-version: 22
 
       - name: Install Copilot CLI
+        if: steps.gate.outputs.run == 'true'
         run: npm install -g @github/copilot
 
       - name: Pick a pending topic
-        run: |
-          echo "TODAY=$(date -u +%F)" >> "$GITHUB_ENV"
-          echo "TOPIC=$(grep -E '^- [a-z0-9-]+$' TOPICS.md | sed 's/^- //' | shuf -n 1)" >> "$GITHUB_ENV"
+        if: steps.gate.outputs.run == 'true'
+        run: echo "TOPIC=$(grep -E '^- [a-z0-9-]+$' TOPICS.md | sed 's/^- //' | shuf -n 1)" >> "$GITHUB_ENV"
 
       - name: Generate the model with Copilot
+        if: steps.gate.outputs.run == 'true'
         env:
           COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
         run: |
@@ -38,6 +59,7 @@ jobs:
             --allow-tool='shell(cat:*)' --allow-tool='shell(ls:*)' --no-ask-user
 
       - name: Verify the result
+        if: steps.gate.outputs.run == 'true'
         run: |
           script=$(git ls-files --others --exclude-standard models/*.py | head -n 1)
           test -n "$script" || { echo "No new model was created"; exit 1; }
@@ -47,6 +69,7 @@ jobs:
           python3 "$script" > /dev/null
 
       - name: Commit and push
+        if: steps.gate.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
