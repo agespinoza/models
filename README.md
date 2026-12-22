@@ -3,6 +3,10 @@
 One simple Python analysis model per day. Each model is a single self-contained script
 using only the standard library, with a different topic every day.
 
+From 2026-12-23 on, every model answers a real question with a real public dataset (a small
+snapshot is stored in [data/](data), with its source and license in the docs) and can be reused
+on your own CSV with `--csv`.
+
 ```bash
 python3 models/<date>-<topic>.py
 ```
