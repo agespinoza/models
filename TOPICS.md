@@ -4,11 +4,11 @@ Source of truth for which daily model was done on which day. A topic is never re
 
 ## Done
 
-| Date       | Topic               | File                                       | Summary                                              |
-|------------|---------------------|--------------------------------------------|------------------------------------------------------|
-| 2026-12-21 | k-nearest-neighbors | `models/2026-12-21-k-nearest-neighbors.py` | Classify fruits by majority vote of k closest points |
-| 2026-12-22 | zscore-outliers     | `models/2026-12-22-zscore-outliers.py`     | Flag response-time spikes with z-score vs modified z |
-| 2026-12-22 | kde                 | `models/2026-12-22-kde.py`                 | Smooth density of bimodal ages; bandwidth effect     |
+| Date       | Topic               | File                                       | Summary                                              | Docs |
+|------------|---------------------|--------------------------------------------|------------------------------------------------------|------|
+| 2026-12-21 | k-nearest-neighbors | `models/2026-12-21-k-nearest-neighbors.py` | Classify fruits by majority vote of k closest points | [doc](docs/2026-12-21-k-nearest-neighbors.md) |
+| 2026-12-22 | zscore-outliers     | `models/2026-12-22-zscore-outliers.py`     | Flag response-time spikes with z-score vs modified z | [doc](docs/2026-12-22-zscore-outliers.md) |
+| 2026-12-22 | kde                 | `models/2026-12-22-kde.py`                 | Smooth density of bimodal ages; bandwidth effect     | [doc](docs/2026-12-22-kde.md) |
 
 ## Pending ideas (pick one at random each day, then move it to Done)
 
