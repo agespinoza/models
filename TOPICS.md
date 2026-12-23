@@ -8,6 +8,7 @@ Source of truth for which daily model was done on which day. A topic is never re
 |------------|---------------------|--------------------------------------------|------------------------------------------------------|-----------|------|
 | 2026-12-21 | k-nearest-neighbors | `models/2026-12-21-k-nearest-neighbors.py` | Identify penguin species by k nearest neighbors      | Palmer Penguins (vega-datasets) | [doc](docs/2026-12-21-k-nearest-neighbors.md) |
 | 2026-12-22 | ab-test             | `models/2026-12-22-ab-test.py`             | Did job training raise employment? A/B z-test | NSW job-training experiment (causaldata/Rdatasets) | [doc](docs/2026-12-22-ab-test.md) |
+| 2026-12-23 | monte-carlo-pi      | `models/2026-12-23-monte-carlo-pi.py`      | Estimate pi and country areas with random darts | Natural Earth 110m countries | [doc](docs/2026-12-23-monte-carlo-pi.md) |
 
 ## Pending ideas (pick one at random each day, then move it to Done)
 
@@ -16,7 +17,6 @@ Source of truth for which daily model was done on which day. A topic is never re
 - moving-average
 - naive-bayes
 - logistic-regression
-- monte-carlo-pi
 - markov-chain
 - exponential-smoothing
 - decision-stump
