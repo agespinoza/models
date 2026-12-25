@@ -10,6 +10,7 @@ Source of truth for which daily model was done on which day. A topic is never re
 | 2026-12-22 | ab-test             | `models/2026-12-22-ab-test.py`             | Did job training raise employment? A/B z-test | NSW job-training experiment (causaldata/Rdatasets) | [doc](docs/2026-12-22-ab-test.md) |
 | 2026-12-23 | monte-carlo-pi      | `models/2026-12-23-monte-carlo-pi.py`      | Estimate pi and country areas with random darts | Natural Earth 110m countries | [doc](docs/2026-12-23-monte-carlo-pi.md) |
 | 2026-12-24 | decision-stump      | `models/2026-12-24-decision-stump.py`      | Best one-measurement rule to flag tumors | Breast Cancer Wisconsin Diagnostic (UCI) | [doc](docs/2026-12-24-decision-stump.md) |
+| 2026-12-25 | kde                 | `models/2026-12-25-kde.py`                 | Old Faithful: do waits have two typical values? | Old Faithful geyser (Rdatasets) | [doc](docs/2026-12-25-kde.md) |
 
 ## Pending ideas (pick one at random each day, then move it to Done)
 
@@ -24,4 +25,3 @@ Source of truth for which daily model was done on which day. A topic is never re
 - bootstrap-ci
 - arima-lite
 - zscore-outliers
-- kde
