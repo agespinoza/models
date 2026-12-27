@@ -1,0 +1,189 @@
+iso3,country,region,life_expectancy,gdp_per_capita_ppp,fertility_rate,infant_mortality
+AFG,Afghanistan,"Middle East, North Africa, Afghanistan & Pakistan",62.941,2583.485,5.238,56.6
+AGO,Angola,Sub-Saharan Africa ,63.051,8621.659,5.442,35.5
+ALB,Albania,Europe & Central Asia,79.467,16399.241,1.395,8
+AND,Andorra,Europe & Central Asia,84.098,57475.069,1.045,2.9
+ARE,United Arab Emirates,"Middle East, North Africa, Afghanistan & Pakistan",82.596,79816.302,1.247,5
+ARG,Argentina,Latin America & Caribbean ,76.847,23516.826,1.882,8.9
+ARM,Armenia,Europe & Central Asia,76.222,14975.754,1.6,10.7
+ATG,Antigua and Barbuda,Latin America & Caribbean ,77.168,26550.59,1.468,8
+AUS,Australia,East Asia & Pacific,82.9,53059.351,1.657,3.2
+AUT,Austria,Europe & Central Asia,81.895,60354.928,1.46,2.9
+AZE,Azerbaijan,Europe & Central Asia,73.29,16675.318,1.81,16.5
+BDI,Burundi,Sub-Saharan Africa ,62.18,868.424,5.271,35.7
+BEL,Belgium,Europe & Central Asia,81.995,56712.47,1.6,3.3
+BEN,Benin,Sub-Saharan Africa ,59.888,3794.542,4.9,51.8
+BFA,Burkina Faso,Sub-Saharan Africa ,60.184,2232.163,4.681,50.2
+BGD,Bangladesh,South Asia,72.625,6047.124,2.18,25.4
+BGR,Bulgaria,Europe & Central Asia,75.112,26758.775,1.79,5.5
+BHR,Bahrain,"Middle East, North Africa, Afghanistan & Pakistan",80.471,56599.521,1.843,6.5
+BHS,"Bahamas, The",Latin America & Caribbean ,71.408,36234.057,1.397,16
+BIH,Bosnia and Herzegovina,Europe & Central Asia,77.394,16428.713,1.509,5.9
+BLR,Belarus,Europe & Central Asia,74.227,22301.593,1.382,2.4
+BLZ,Belize,Latin America & Caribbean ,72.577,10501.108,2.142,11.4
+BOL,Bolivia,Latin America & Caribbean ,67.82,11005.354,2.688,18.4
+BRA,Brazil,Latin America & Caribbean ,75.809,16069.838,1.705,12.9
+BRB,Barbados,Latin America & Caribbean ,76.495,19986.873,1.715,10.6
+BRN,Brunei Darussalam,East Asia & Pacific,75.049,69353.68,1.819,9
+BTN,Bhutan,South Asia,72.005,12909.101,1.448,17.9
+BWA,Botswana,Sub-Saharan Africa ,67.167,15960.016,2.906,37.4
+CAF,Central African Republic,Sub-Saharan Africa ,31.53,1477.793,6.09,128.9
+CAN,Canada,North America,82.159,50499.082,1.47,4.5
+CHE,Switzerland,Europe & Central Asia,83.905,75267.008,1.48,3.5
+CHL,Chile,Latin America & Caribbean ,80.324,25613.91,1.43,6
+CHN,China,East Asia & Pacific,77.94,17600.891,1.496,6
+CIV,Cote d'Ivoire,Sub-Saharan Africa ,60.274,5516.391,4.523,51.8
+CMR,Cameroon,Sub-Saharan Africa ,61.695,4241.112,4.651,46.9
+COD,"Congo, Dem. Rep.",Sub-Saharan Africa ,60.242,1056.172,6.253,56.5
+COG,"Congo, Rep.",Sub-Saharan Africa ,63.152,5719.6,4.38,33.2
+COL,Colombia,Latin America & Caribbean ,76.793,16181.591,1.71,12.3
+COM,Comoros,Sub-Saharan Africa ,65.662,3312.75,4.138,39.8
+CPV,Cabo Verde,Sub-Saharan Africa ,75.449,8645.756,1.698,13.2
+CRI,Costa Rica,Latin America & Caribbean ,80.296,23461.288,1.6,7.9
+CYP,Cyprus,Europe & Central Asia,81.454,44393.715,1.33,2.5
+CZE,Czechia,Europe & Central Asia,79.229,45614.017,1.71,2.4
+DEU,Germany,Europe & Central Asia,81.293,59652.186,1.54,3.1
+DJI,Djibouti,"Middle East, North Africa, Afghanistan & Pakistan",64.381,5398.003,2.798,50.2
+DMA,Dominica,Latin America & Caribbean ,71.305,16020.594,1.504,30.6
+DNK,Denmark,Europe & Central Asia,81.451,60594.966,1.7,3.3
+DOM,Dominican Republic,Latin America & Caribbean ,73.112,19766.763,2.366,30.9
+DZA,Algeria,"Middle East, North Africa, Afghanistan & Pakistan",75.682,13892.533,2.997,20.7
+ECU,Ecuador,Latin America & Caribbean ,77.286,12543.015,2.035,11.7
+EGY,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",71.213,13363.733,2.87,22.9
+ESP,Spain,Europe & Central Asia,83.832,44042.758,1.23,2.6
+EST,Estonia,Europe & Central Asia,78.646,40586.378,1.66,1.9
+ETH,Ethiopia,Sub-Saharan Africa ,65.741,2242.445,4.347,40.8
+FIN,Finland,Europe & Central Asia,81.983,52276.112,1.35,1.9
+FJI,Fiji,East Asia & Pacific,67.009,12978.094,2.385,20.3
+FRA,France,Europe & Central Asia,82.827,51130.472,1.86,3.3
+FSM,"Micronesia, Fed. Sts.",East Asia & Pacific,66.196,3741.709,2.883,23.7
+GAB,Gabon,Sub-Saharan Africa ,67.337,15949.637,3.884,30.1
+GBR,United Kingdom,Europe & Central Asia,81.369,50728.645,1.632,3.8
+GEO,Georgia,Europe & Central Asia,74.165,16560.659,2.021,8.2
+GHA,Ghana,Sub-Saharan Africa ,64.455,6002.55,3.593,32.9
+GIN,Guinea,Sub-Saharan Africa ,59.379,4737.309,4.576,67
+GMB,"Gambia, The",Sub-Saharan Africa ,64.427,2421.723,4.33,38.2
+GNB,Guinea-Bissau,Sub-Saharan Africa ,62.161,2069.144,4.153,48.6
+GNQ,Equatorial Guinea,Sub-Saharan Africa ,62.297,16451.364,4.429,55.7
+GRC,Greece,Europe & Central Asia,81.639,32220.931,1.34,3.5
+GRD,Grenada,Latin America & Caribbean ,74.971,16446.114,1.542,16.8
+GTM,Guatemala,Latin America & Caribbean ,71.639,10755.88,2.593,20.2
+GUY,Guyana,Latin America & Caribbean ,69.067,13240.971,2.521,27.1
+HND,Honduras,Latin America & Caribbean ,72.124,5784.931,2.611,14.9
+HRV,Croatia,Europe & Central Asia,78.224,33210.688,1.47,4
+HTI,Haiti,Latin America & Caribbean ,64.328,3236.975,2.862,44.7
+HUN,Hungary,Europe & Central Asia,76.32,35627.232,1.58,3.4
+IDN,Indonesia,East Asia & Pacific,70.349,11986.47,2.205,18.5
+IND,India,South Asia,70.746,6945.403,2.12,29.8
+IRL,Ireland,Europe & Central Asia,82.702,92001.364,1.69,3
+IRN,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",76.855,13927.513,1.766,12.1
+IRQ,Iraq,"Middle East, North Africa, Afghanistan & Pakistan",71.245,11285.502,3.48,23.5
+ISL,Iceland,Europe & Central Asia,83.163,61270.132,1.74,2.1
+ISR,Israel,"Middle East, North Africa, Afghanistan & Pakistan",82.805,41176.911,3.01,2.9
+ITA,Italy,Europe & Central Asia,83.498,46564.012,1.27,2.6
+JAM,Jamaica,Latin America & Caribbean ,71.532,10845.011,1.39,17.2
+JOR,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",76.865,10305.656,2.855,13.7
+JPN,Japan,East Asia & Pacific,84.356,43743.531,1.36,1.8
+KAZ,Kazakhstan,Europe & Central Asia,73.658,28689.271,2.89,8.1
+KEN,Kenya,Sub-Saharan Africa ,62.939,4687.378,3.433,37
+KGZ,Kyrgyz Republic,Europe & Central Asia,71.6,5304.228,3.3,16
+KHM,Cambodia,East Asia & Pacific,70.127,6153.994,2.725,20.1
+KIR,Kiribati,East Asia & Pacific,65.866,2762.938,3.29,42.9
+KNA,St. Kitts and Nevis,Latin America & Caribbean ,71.54,32482.094,1.568,15.9
+KOR,"Korea, Rep.",East Asia & Pacific,83.227,46511.22,0.918,2.6
+KWT,Kuwait,"Middle East, North Africa, Afghanistan & Pakistan",81.97,50703.0,2.082,7.6
+LAO,Lao PDR,East Asia & Pacific,67.911,7743.219,2.589,33.3
+LBN,Lebanon,"Middle East, North Africa, Afghanistan & Pakistan",78.208,21754.665,2.327,12.6
+LBR,Liberia,Sub-Saharan Africa ,61.232,1899.522,4.257,63.3
+LBY,Libya,"Middle East, North Africa, Afghanistan & Pakistan",72.941,16194.108,2.539,9.2
+LCA,St. Lucia,Latin America & Caribbean ,72.249,18662.784,1.424,16.6
+LKA,Sri Lanka,South Asia,76.698,14112.953,2.022,6.2
+LSO,Lesotho,Sub-Saharan Africa ,55.249,2568.341,2.924,63.5
+LTU,Lithuania,Europe & Central Asia,76.283,40855.938,1.43,3.3
+LUX,Luxembourg,Europe & Central Asia,82.639,121371.74,1.34,2
+LVA,Latvia,Europe & Central Asia,75.388,32190.873,1.61,3.3
+MAR,Morocco,"Middle East, North Africa, Afghanistan & Pakistan",74.245,8046.229,2.342,17.8
+MDA,Moldova,Europe & Central Asia,70.181,13413.223,1.78,14.1
+MDG,Madagascar,Sub-Saharan Africa ,63.504,1612.298,4.221,44.1
+MDV,Maldives,South Asia,79.707,23077.211,1.64,6.4
+MEX,Mexico,Latin America & Caribbean ,74.53,20964.277,2.02,13.7
+MHL,Marshall Islands,East Asia & Pacific,66.047,6045.062,3.012,26.2
+MKD,North Macedonia,Europe & Central Asia,76.602,20664.942,1.34,6.3
+MLI,Mali,Sub-Saharan Africa ,59.217,2819.866,5.892,57.6
+MLT,Malta,"Middle East, North Africa, Afghanistan & Pakistan",82.659,51392.501,1.14,5.4
+MMR,Myanmar,East Asia & Pacific,66.457,6101.372,2.206,38.4
+MNE,Montenegro,Europe & Central Asia,76.683,23705.38,1.8,2.6
+MNG,Mongolia,East Asia & Pacific,71.053,13604.979,3,12.8
+MOZ,Mozambique,Sub-Saharan Africa ,61.306,1388.797,5.016,49.2
+MRT,Mauritania,Sub-Saharan Africa ,67.64,5610.132,4.984,34.9
+MUS,Mauritius,Sub-Saharan Africa ,74.236,26267.457,1.41,14
+MWI,Malawi,Sub-Saharan Africa ,64.995,1450.01,3.952,38.3
+MYS,Malaysia,East Asia & Pacific,75.9,28933.928,1.777,6.8
+NAM,Namibia,Sub-Saharan Africa ,63.546,9609.486,3.404,42.8
+NER,Niger,Sub-Saharan Africa ,60.031,1367.561,6.537,69.3
+NGA,Nigeria,Sub-Saharan Africa ,53.009,7551.394,4.861,69.1
+NIC,Nicaragua,Latin America & Caribbean ,73.764,5981.111,2.321,12.6
+NLD,Netherlands,Europe & Central Asia,82.112,62345.254,1.57,3.5
+NOR,Norway,Europe & Central Asia,82.959,73630.072,1.53,2
+NPL,Nepal,South Asia,69.299,4260.674,2.08,27.1
+NRU,Naoero,East Asia & Pacific,61.393,10554.522,3.531,11.1
+NZL,New Zealand,East Asia & Pacific,82.056,45295.824,1.72,4.4
+OMN,Oman,"Middle East, North Africa, Afghanistan & Pakistan",79.946,37250.611,2.696,8.7
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",66.729,5037.534,3.81,56.3
+PAN,Panama,Latin America & Caribbean ,78.514,33239.733,2.288,12.6
+PER,Peru,Latin America & Caribbean ,76.275,13563.537,2.086,12.5
+PHL,Philippines,East Asia & Pacific,69.68,8924.101,2.215,22.6
+PLW,Palau,East Asia & Pacific,68.982,18576.749,1.984,19.8
+PNG,Papua New Guinea,East Asia & Pacific,65.331,4059.829,3.322,36.2
+POL,Poland,Europe & Central Asia,77.905,35882.366,1.44,3.8
+PRT,Portugal,Europe & Central Asia,81.676,37616.219,1.44,2.8
+PRY,Paraguay,Latin America & Caribbean ,73.668,14149.599,2.525,17
+PSE,West Bank and Gaza,"Middle East, North Africa, Afghanistan & Pakistan",75.811,6508.448,3.591,13.6
+QAT,Qatar,"Middle East, North Africa, Afghanistan & Pakistan",82.945,101336.789,1.731,5.4
+ROU,Romania,Europe & Central Asia,75.607,33216.028,1.77,5.6
+RUS,Russian Federation,Europe & Central Asia,73.084,30963.854,1.504,4.8
+RWA,Rwanda,Sub-Saharan Africa ,66.691,2374.406,3.985,31.7
+SAU,Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan",78.313,59560.254,2.49,5.7
+SDN,Sudan,Sub-Saharan Africa ,65.803,3914.226,4.617,43.4
+SEN,Senegal,Sub-Saharan Africa ,67.668,4234.356,4.1,34.8
+SGP,Singapore,East Asia & Pacific,83.595,105521.619,1.14,2
+SLB,Solomon Islands,East Asia & Pacific,69.981,2512.014,3.8,18.7
+SLE,Sierra Leone,Sub-Saharan Africa ,59.593,2704.058,4.192,64
+SLV,El Salvador,Latin America & Caribbean ,71.725,9756.752,1.838,10.6
+SMR,San Marino,Europe & Central Asia,85.257,57444.121,1.096,1.5
+SOM,"Somalia, Fed. Rep.",Sub-Saharan Africa ,57.249,1560.257,6.56,75
+SRB,Serbia,Europe & Central Asia,75.937,20587.257,1.52,4.8
+STP,Sao Tome and Principe,Sub-Saharan Africa ,68.043,4655.485,3.9,11.3
+SUR,Suriname,Latin America & Caribbean ,71.773,19771.548,2.347,17.1
+SVK,Slovak Republic,Europe & Central Asia,77.666,33985.676,1.57,5
+SVN,Slovenia,Europe & Central Asia,81.529,42373.251,1.61,2
+SWE,Sweden,Europe & Central Asia,83.11,56909.753,1.71,2.2
+SWZ,Eswatini,Sub-Saharan Africa ,59.85,9248.297,2.925,47.6
+SYC,Seychelles,Sub-Saharan Africa ,74.046,34219.061,2.31,13.6
+SYR,Syrian Arab Republic,"Middle East, North Africa, Afghanistan & Pakistan",70.97,3587.6,2.878,21.1
+TCA,Turks and Caicos Islands,Latin America & Caribbean ,77.691,31173.38,1.617,3.6
+TCD,Chad,Sub-Saharan Africa ,52.993,2351.653,6.412,64.6
+TGO,Togo,Sub-Saharan Africa ,61.061,2459.857,4.45,40.2
+THA,Thailand,East Asia & Pacific,77.197,19963.392,1.285,8.9
+TJK,Tajikistan,Europe & Central Asia,70.962,3459.974,3.281,25
+TKM,Turkmenistan,Europe & Central Asia,69.405,15389.246,2.834,33.9
+TLS,Timor-Leste,East Asia & Pacific,66.496,4556.697,3.116,39.6
+TON,Tonga,East Asia & Pacific,72.292,6473.321,3.274,8.8
+TTO,Trinidad and Tobago,Latin America & Caribbean ,72.836,29293.262,1.578,19.2
+TUN,Tunisia,"Middle East, North Africa, Afghanistan & Pakistan",75.599,12494.791,2.1,14.4
+TUR,Turkiye,Europe & Central Asia,77.737,29016.456,1.89,9.4
+TUV,Tuvalu,East Asia & Pacific,66.109,5358.952,3.331,19.4
+TZA,Tanzania,Sub-Saharan Africa ,66.007,2981.875,4.866,34.5
+UGA,Uganda,Sub-Saharan Africa ,66.354,2441.374,4.744,36.9
+UKR,Ukraine,Europe & Central Asia,73.92,14217.486,1.218,8.3
+URY,Uruguay,Latin America & Caribbean ,77.503,25782.694,1.567,6.2
+USA,United States,North America,78.788,65227.957,1.706,5.5
+UZB,Uzbekistan,Europe & Central Asia,72.093,10182.787,2.869,14.9
+VCT,St. Vincent and the Grenadines,Latin America & Caribbean ,70.994,15326.265,1.864,12.8
+VNM,Viet Nam,East Asia & Pacific,74.211,11029.273,1.943,14.1
+VUT,Vanuatu,East Asia & Pacific,70.783,3762.094,3.79,15.1
+WSM,Samoa,East Asia & Pacific,70.269,6638.185,4.061,14.9
+XKX,Kosovo,Europe & Central Asia,77.249,10861.053,1.575,10.2
+ZAF,South Africa,Sub-Saharan Africa ,66.071,13876.371,2.264,25.1
+ZMB,Zambia,Sub-Saharan Africa ,62.914,3361.398,4.418,36.1
+ZWE,Zimbabwe,Sub-Saharan Africa ,61.06,4165.922,3.748,55.8
