@@ -13,11 +13,11 @@ Source of truth for which daily model was done on which day. A topic is never re
 | 2026-12-25 | kde                 | `models/2026-12-25-kde.py`                 | Old Faithful: do waits have two typical values? | Old Faithful geyser (Rdatasets) | [doc](docs/2026-12-25-kde.md) |
 | 2026-12-26 | naive-bayes         | `models/2026-12-26-naive-bayes.py`         | Poisonous or edible? Naive Bayes on mushroom traits | Mushroom (UCI) | [doc](docs/2026-12-26-naive-bayes.md) |
 | 2026-12-27 | k-means             | `models/2026-12-27-k-means.py`             | Group countries by development indicators | World Bank WDI | [doc](docs/2026-12-27-k-means.md) |
+| 2026-12-28 | moving-average      | `models/2026-12-28-moving-average.py`      | Is the euro trending up or down vs the dollar? | ECB rates via Frankfurter | [doc](docs/2026-12-28-moving-average.md) |
 
 ## Pending ideas (pick one at random each day, then move it to Done)
 
 - linear-regression
-- moving-average
 - logistic-regression
 - markov-chain
 - exponential-smoothing
