@@ -10,6 +10,7 @@ data/2026-12-29-linear-regression.csv (columns: mpg, weight_lbs, horsepower, mod
 Run:
     python3 models/2026-12-29-linear-regression.py
     python3 models/2026-12-29-linear-regression.py --csv my.csv --target price --features size,age
+    
 """
 
 import argparse
