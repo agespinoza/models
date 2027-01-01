@@ -17,10 +17,10 @@ Source of truth for which daily model was done on which day. A topic is never re
 | 2026-12-29 | linear-regression   | `models/2026-12-29-linear-regression.py`   | How much mpg does extra car weight cost? | Auto MPG (UCI via vega-datasets) | [doc](docs/2026-12-29-linear-regression.md) |
 | 2026-12-30 | exponential-smoothing | `models/2026-12-30-exponential-smoothing.py` | Forecast Berlin monthly temperature (Holt-Winters) | Open-Meteo archive (ERA5) | [doc](docs/2026-12-30-exponential-smoothing.md) |
 | 2026-12-31 | markov-chain        | `models/2026-12-31-markov-chain.py`        | London rain: tomorrow's weather from today's | Open-Meteo archive (ERA5) | [doc](docs/2026-12-31-markov-chain.md) |
+| 2027-01-01 | logistic-regression | `models/2027-01-01-logistic-regression.py` | Which health signals predict diabetes? Odds ratios | Pima diabetes (NIDDK via MASS/Rdatasets) | [doc](docs/2027-01-01-logistic-regression.md) |
 
 ## Pending ideas (pick one at random each day, then move it to Done)
 
-- logistic-regression
 - pca
 - bootstrap-ci
 - arima-lite
